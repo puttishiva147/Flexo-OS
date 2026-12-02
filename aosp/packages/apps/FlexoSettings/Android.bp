@@ -1,0 +1,9 @@
+android_app {
+    name: "FlexoSettings",
+    srcs: ["src/**/*.java"],
+    manifest: "AndroidManifest.xml",
+    platform_apis: true,
+    certificate: "platform",
+    privileged: false,
+    product_specific: true,
+}
