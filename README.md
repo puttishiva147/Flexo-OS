@@ -1,5 +1,9 @@
 # FLEXO OS
 
+<p align="center">
+  <a href="https://shiva-technologies-group.vercel.app/"><img src="https://img.shields.io/badge/Explore%20STG-Official%20Website-C9A96E?style=for-the-badge&labelColor=111111" alt="Explore Shiva Technologies Group" /></a>
+</p>
+
 FLEXO OS is an AOSP-based Android platform project focused on privacy-respecting defaults, clear permission controls, a minimal system experience, and reproducible builds. It is independent of Flexo-Ai.
 
 ## Initial source baseline
