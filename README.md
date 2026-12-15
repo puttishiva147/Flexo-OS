@@ -37,3 +37,11 @@ See [SECURITY.md](SECURITY.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), an
 ## License
 
 Project-specific files are licensed under Apache-2.0. AOSP components retain their respective upstream licenses. See [LICENSE](LICENSE).
+
+---
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/puttishiva147/AppKart/main/assets/stg-wordmark.svg" alt="Shiva Technologies Group (STG) official wordmark" width="360" />
+  <p><strong>Developed &amp; Maintained by Shiva Technologies Group (STG)</strong></p>
+  <p>This project is part of the STG product portfolio. Its product identity, technical scope, licence, and third-party attributions remain as documented above.</p>
+</div>
